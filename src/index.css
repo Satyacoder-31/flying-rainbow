@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fr-cream: #fff8ef;
+  --fr-ink: #2b2540;
+  --fr-muted: #6b6585;
+  --fr-pink: #ff8fb1;
+  --fr-sky: #7cc8f5;
+  --fr-sunshine: #ffd24d;
+  --fr-lavender: #b9a4f2;
+  --fr-coral: #ff7a6b;
+  --fr-mint: #8ee0b8;
+}
+
+html {
+  scroll-behavior: smooth; /* fallback; Lenis drives smooth scroll when motion is allowed */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  @apply bg-white font-body text-ink antialiased;
+}
+
+/* Sticky-header-friendly anchor offset */
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+::selection {
+  background: var(--fr-sunshine);
+  color: var(--fr-ink);
+}
+
+/* Visible, brand-coloured focus rings */
+:focus-visible {
+  outline: 3px solid var(--fr-sky);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Rainbow scroll-progress bar */
+.scroll-progress {
+  background: linear-gradient(
+    90deg,
+    var(--fr-pink),
+    var(--fr-lavender),
+    var(--fr-sky),
+    var(--fr-mint),
+    var(--fr-sunshine)
+  );
+}
+
+/* Decorative blobs & splashes stay behind content */
+.decoration {
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Masonry gallery */
+.masonry {
+  column-gap: 1.25rem;
+  columns: 1;
+}
+@media (min-width: 640px) {
+  .masonry {
+    columns: 2;
+  }
+}
+@media (min-width: 1024px) {
+  .masonry {
+    columns: 3;
+  }
+}
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.25rem;
+}
+
+/* Blur-up image placeholder */
+.img-blur {
+  background: linear-gradient(120deg, #ffe3ec, #e3f4fe);
+}
+
+/* Modal panel — dvh-based cap with vh fallback for older browsers */
+.modal-panel {
+  max-height: 88vh;
+  max-height: 85dvh;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Loading splash — rainbow arcs draw themselves */
+.splash-arc {
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: splash-draw 0.5s ease-out forwards;
+}
+@keyframes splash-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}

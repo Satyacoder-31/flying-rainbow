@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output (Cloudflare/GitHub Pages deploy via CI or direct upload)
+dist/
+
+# Environment & secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
