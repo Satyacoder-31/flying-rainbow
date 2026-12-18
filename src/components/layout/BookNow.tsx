@@ -20,7 +20,7 @@ export function BookNow() {
         onClick={() => setOpen(true)}
         aria-haspopup="dialog"
         aria-expanded={open}
-        className="fixed bottom-5 left-4 z-40 inline-flex h-14 items-center gap-2 rounded-full bg-coral px-5 text-base font-extrabold text-ink shadow-lift transition-colors hover:bg-coral/90 motion-safe:animate-shakeNudge sm:left-6"
+        className="floating-action group fixed left-4 z-40 inline-flex h-14 items-center gap-2 rounded-full bg-coral px-5 text-base font-extrabold text-ink shadow-lift transition-colors hover:bg-coral/90 motion-safe:animate-shakeNudge sm:left-6"
         initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 1.4, duration: 0.5, ease: "easeOut" }}

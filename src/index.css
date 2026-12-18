@@ -103,6 +103,25 @@ section[id] {
   -webkit-overflow-scrolling: touch;
 }
 
+/* Floating action pills (WhatsApp / Book Now) — lifted while the cookie
+   banner is open so nothing collides */
+.floating-action {
+  bottom: 1.25rem;
+}
+@media (min-width: 640px) {
+  .floating-action {
+    bottom: 1.5rem;
+  }
+}
+body.fr-banner-open .floating-action {
+  bottom: 7.5rem;
+}
+@media (min-width: 1024px) {
+  body.fr-banner-open .floating-action {
+    bottom: 1.5rem;
+  }
+}
+
 /* Loading splash — rainbow arcs draw themselves */
 .splash-arc {
   stroke-dasharray: 200;

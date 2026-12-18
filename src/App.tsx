@@ -4,6 +4,7 @@ import { Footer } from "./components/layout/Footer";
 import { FloatingWhatsApp } from "./components/layout/FloatingWhatsApp";
 import { BookNow } from "./components/layout/BookNow";
 import { DelayedFormPopup } from "./components/layout/DelayedFormPopup";
+import { CookieBanner } from "./components/layout/CookieBanner";
 import { ScrollProgress } from "./components/layout/ScrollProgress";
 import { Splash } from "./components/layout/Splash";
 import { Hero } from "./components/sections/Hero";
@@ -64,6 +65,7 @@ export default function App() {
       <FloatingWhatsApp />
       <BookNow />
       <DelayedFormPopup />
+      <CookieBanner />
     </>
   );
 }

@@ -11,7 +11,7 @@ export function FloatingWhatsApp() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Chat with Flying Rainbow on WhatsApp (${CONTACTS.phonePrimary})`}
-      className="group fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] shadow-lift transition-transform hover:scale-110 motion-safe:animate-floaty sm:bottom-6 sm:right-6"
+      className="floating-action group fixed right-5 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] shadow-lift transition-transform hover:scale-110 motion-safe:animate-floaty sm:right-6"
     >
       {/* WhatsApp glyph (inline, no external icon lib needed) */}
       <svg viewBox="0 0 32 32" className="h-7 w-7" fill="#fff" aria-hidden="true">
